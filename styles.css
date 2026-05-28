@@ -1,0 +1,38 @@
+body {
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+.section-portada {
+  background: linear-gradient(
+      to bottom right,
+      rgba(255, 255, 255, 0.95),
+      rgba(255, 255, 255, 0.95)
+    ),
+    url("assets/images/portada-fondo.png") center center no-repeat;
+  background-position: cover;
+}
+
+.section-portada h1{
+  margin-bottom: -2rem;
+  z-index: -1;
+}
+
+.section-portada .img-perfil {
+  width: 480px;
+}
+
+.social-icon{
+  height: 48px;
+  width: 48px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid var(--bs-primary);
+  border-radius: 50%;
+  transition: all 0.3s ease;
+}
+
+.social-icon:hover{
+  background-color: var(--bs-primary);
+  color: white;
+}
